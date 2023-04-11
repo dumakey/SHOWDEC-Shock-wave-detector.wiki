@@ -28,6 +28,9 @@ In order to deeply analyze the evolution of the network's training and to unders
 ## Example over a representative dataset
 As it has been stated above, CFD has been used to obtain the raw data from where to generate the dataset to feed SHOWDEC. The CFD tool selected is SU2, an opensource solver developed by the University of Stanford. Paraview has been configured to postprocess the flow solution and extract the Mach contours that conform the dataset of images.
 
+Three cases have been computed:
+* Flow over a high-subsonic aircraft with high aspect ratio wings. Due to this, the structure mounts a strut to enhance the response to aeroelastic problems such as buffetting. On top of the natural acceleration of the flow on the upper side of the wings comes the interaction between the pressure distributions of both surfaces, wing and strut, particularly in the junction region. This results in a complex flow configuration as plotted in the following figure:
+
 <img src="https://user-images.githubusercontent.com/29286764/231094182-410202c2-c868-4ba3-8753-4a46817ea552.png"  width="600" height="500">
 
 Mach contours over a wing slice, for the case of M_inf = 0.74 at AOA = 1 deg.
