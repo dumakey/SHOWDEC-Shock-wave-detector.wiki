@@ -1,3 +1,16 @@
 SHOWDEC (SHock Wave DEteCtor) is a deep learning-based tool to developed to detect the presence of a shock wave over Mach contours, fed via RGB images. These images are obtained using CFD and postprocessing tools. Thus SHOWDEC is a discriminator to detect whether there's a shock wave (1) or not (0) over an airfoil.
 
 The architecture is based on the usage of CNN, particularly taking advantage of the LeNet architecture. With the aim of developing a robust tool, the structure of the code is Python class-based. Furthermore, a setup template is used to configure all the parameters regarding the type of analysis, the training parameters, among others. 
+
+## Training
+The most representative training parameters to set up the case are the following:
+* Learning rate
+* Number of epochs
+* Regularization parameters: L1, L2, dropout
+* Batch size
+* Activation functions (Relu, LeakyRelu, Elu, Swish, Tanh, Sigmoid)
+* Training size (over the whole dataset provided)
+* Possibility to add additional datasets, on top of the main one
+
+## Dataset augmentation
+Due to the lack of a huge dataset
