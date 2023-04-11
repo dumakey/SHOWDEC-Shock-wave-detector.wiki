@@ -1,8 +1,10 @@
 SHOWDEC (SHock Wave DEteCtor) is a deep learning-based tool to developed to detect the presence of a shock wave over Mach contours, fed via RGB images. These images are obtained using CFD and postprocessing tools. Thus SHOWDEC is a discriminator to detect whether there's a shock wave (1) or not (0) over an airfoil.
 
+## Architecture
 The architecture is based on the usage of CNN, particularly taking advantage of the LeNet architecture. With the aim of developing a robust tool, the structure of the code is Python class-based. Furthermore, a setup template is used to configure all the parameters regarding the type of analysis, the training parameters, among others. 
 
-## Training
+## Code
+### Training
 The most representative training parameters to set up the case are the following:
 * Learning rate
 * Number of epochs
@@ -12,7 +14,7 @@ The most representative training parameters to set up the case are the following
 * Training size (over the whole dataset provided)
 * Possibility to add additional datasets, on top of the main one
 
-## Dataset augmentation
+### Dataset augmentation
 Due to the lack of a huge dataset with which to comprehensively train the network, several techniques of data augmentation have been implemented, with the aid of OpenCV. The operations available are the following:
 * Rotation
 * Filtering
@@ -21,5 +23,6 @@ Due to the lack of a huge dataset with which to comprehensively train the networ
 * Zoom
 * Image resizing
 
-## Activation plotting
-In order to deeply analyze the evolution of the network's training and to understand what it sees and how the prediction process evolves with the different parameters provided, an additional method has been implemented to plot the intermediate contours passing through the net
+### Activation plotting
+In order to deeply analyze the evolution of the network's training and to understand what it sees and how the prediction process evolves with the different parameters provided, an additional method has been implemented to plot the intermediate contours passing through the net.
+
