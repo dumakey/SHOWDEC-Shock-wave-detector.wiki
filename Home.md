@@ -13,4 +13,13 @@ The most representative training parameters to set up the case are the following
 * Possibility to add additional datasets, on top of the main one
 
 ## Dataset augmentation
-Due to the lack of a huge dataset
+Due to the lack of a huge dataset with which to comprehensively train the network, several techniques of data augmentation have been implemented, with the aid of OpenCV. The operations available are the following:
+* Rotation
+* Filtering
+* Translation
+* Flipping
+* Zoom
+* Image resizing
+
+## Activation plotting
+In order to deeply analyze the evolution of the network's training and to understand what it sees and how the prediction process evolves with the different parameters provided, an additional method has been implemented to plot the intermediate contours passing through the net
