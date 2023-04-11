@@ -31,12 +31,12 @@ As it has been stated above, CFD has been used to obtain the raw data from where
 Three cases have been computed:
 * Flow over a high-subsonic aircraft with high aspect ratio wings. Due to this, the structure mounts a strut to enhance the response to aeroelastic problems such as buffetting. On top of the natural acceleration of the flow on the upper side of the wings comes the interaction between the pressure distributions of both surfaces, wing and strut, particularly in the junction region. This results in a complex flow configuration as plotted in the following figure:
 
-<img src="https://user-images.githubusercontent.com/29286764/231094182-410202c2-c868-4ba3-8753-4a46817ea552.png"  width="600" height="500">
+<img src="https://user-images.githubusercontent.com/29286764/231094182-410202c2-c868-4ba3-8753-4a46817ea552.png"  width="400" height="300">
 
 Mach contours over a wing slice, for the case of M_inf = 0.74 at AOA = 1 deg.
 
 
-<img src="https://user-images.githubusercontent.com/29286764/231093801-bfa4bd61-b9c5-4d47-a9b3-480d47d5a21e.png"  width="600" height="500">
+<img src="https://user-images.githubusercontent.com/29286764/231093801-bfa4bd61-b9c5-4d47-a9b3-480d47d5a21e.png"  width="400" height="300">
 
 Mach contours over a wing slice, for the case of M_inf = 0.20 at AOA = 5 deg.
  
