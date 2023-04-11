@@ -29,9 +29,11 @@ In order to deeply analyze the evolution of the network's training and to unders
 As it has been stated above, CFD has been used to obtain the raw data from where to generate the dataset to feed SHOWDEC. The CFD tool selected is SU2, an opensource solver developed by the University of Stanford. Paraview has been configured to postprocess the flow solution and extract the Mach contours that conform the dataset of images.
 
 <img src="https://user-images.githubusercontent.com/29286764/231094182-410202c2-c868-4ba3-8753-4a46817ea552.png"  width="600" height="500">
+
 Mach contours over a wing slice, for the case of M_inf = 0.74 at AOA = 1 deg.
 
 <img src="https://user-images.githubusercontent.com/29286764/231093801-bfa4bd61-b9c5-4d47-a9b3-480d47d5a21e.png"  width="600" height="500">
+
 Mach contours over a wing slice, for the case of M_inf = 0.20 at AOA = 5 deg.
  
 In order to perform a sensitivity analysis so as to assess the efect of the addition or suppresion of images on the training process, two datasets have been defined:
