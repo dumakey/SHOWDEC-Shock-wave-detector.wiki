@@ -25,6 +25,8 @@ Due to the lack of a huge dataset with which to comprehensively train the networ
 ### Activation plotting
 In order to deeply analyze the evolution of the network's training and to understand what it sees and how the prediction process evolves with the different parameters provided, an additional method has been implemented to plot the intermediate contours passing through the net.
 
+<img src="https://user-images.githubusercontent.com/29286764/232027778-bf7ec667-0b59-49d7-a52d-f994989661f2.png"  width="500" height="400">
+
 ## Example over a representative dataset
 As it has been stated above, CFD has been used to obtain the raw data from where to generate the dataset to feed SHOWDEC. The CFD tool selected is SU2, an opensource solver developed by the University of Stanford. Paraview has been configured to postprocess the flow solution and extract the Mach contours that conform the dataset of images.
 
