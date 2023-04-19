@@ -59,6 +59,7 @@ The datasets are the following for both cases:
 As stated above, since this amount of training samples is far from enough several techniques of data augmentation have been performed on this original dataset to greatly increase the number of samples. The following datasets have been defined:
 - Augmented dataset #1: composed of slices based on the originals but with the operations of rotation and Gaussian filtering applied on them.
 - Augmented dataset #2: the same operations that those applied in the augmented dataset #1 but with the additional horizontal flip operation.
+
 Some examples of the new virtual slices:
 
 
