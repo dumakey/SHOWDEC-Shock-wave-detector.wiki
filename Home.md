@@ -53,7 +53,22 @@ The images from the dataset are obtained by generating Mach contour plots from t
 The way the images have been labelled is by setting 1 (True) if a clear shockwave is observed (like in the left picture above) and 0 (False) otherwise (see the right picture above).
 
 The datasets are the following for both cases:
-- Case 1: 123 slices (samples)
+- Case #1: 123 samples, 
+- Case #2: 21 samples, all of them with no shockwave on it.
+
+As stated above, since this amount of training samples is far from enough several techniques of data augmentation have been performed on this original dataset to greatly increase the number of samples. The following datasets have been defined:
+- Augmented dataset #1: composed of slices based on the originals but with the operations of rotation and Gaussian filtering applied on them.
+- Augmented dataset #2: the same operations that those applied in the augmented dataset #1 but with the additional horizontal flip operation.
+Some examples of the new virtual slices:
+
+
+<img src="https://user-images.githubusercontent.com/29286764/233053510-8e3344ad-ac1c-41a6-9296-a60611c360e1.jpg"  width="400" height="300">
+
+<img src="https://user-images.githubusercontent.com/29286764/233053307-aa9886ac-1d53-4f95-bacc-70814c4bc5b2.jpg"  width="400" height="300">
+
+<img src="https://user-images.githubusercontent.com/29286764/233053461-fd40e1ea-5e18-4bff-80a5-e2a22a85686a.jpg"  width="400" height="300">
+
+<img src="https://user-images.githubusercontent.com/29286764/233053387-0ec7b972-9215-4b27-867e-e930a15c19d9.jpg"  width="400" height="300">
 
 ### Results
 Evolution loss
