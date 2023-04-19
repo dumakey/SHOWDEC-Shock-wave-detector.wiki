@@ -44,10 +44,16 @@ Mach contours over a wing slice, for the case of M_inf = 0.20 at AOA = 5 deg.
 
 *Flow over a convertible aircraft-car flying at subsonic regime. The reason to include this case as well is due to the fact that this vehicle mounts low-aspect ratio wings, so that the influence of the rest of the surfaces over the wing is greater on this type of vehicle than on a typical aircraft.
 
-The images from the dataset are obtained by generating Mach contour plots from slices of the wing. These slices have been generated as well with a postprocessing CFD tool called Paraview.  
-The two datasets have been defined:
-* Original dataset, 150 samples.
-* Augmented dataset
+The images from the dataset are obtained by generating Mach contour plots from transversal slices of the wing. These slices have been generated as well with a postprocessing CFD tool called Paraview, using two colour palettes in order to enrich the variety of slices that the network will use to be trained. For example, 
+
+<img src="https://user-images.githubusercontent.com/29286764/233048792-b974d64f-bd07-45e5-8b37-bc569fdeee92.png"  width="400" height="300">
+
+<img src="https://user-images.githubusercontent.com/29286764/233049293-45148a24-df8e-47e2-8988-d0bc0e747b98.png"  width="400" height="300">
+
+The way the images have been labelled is by setting 1 (True) if a clear shockwave is observed (like in the left picture above) and 0 (False) otherwise (see the right picture above).
+
+The datasets are the following for both cases:
+- Case 1: 123 slices (samples)
 
 ### Results
 Evolution loss
