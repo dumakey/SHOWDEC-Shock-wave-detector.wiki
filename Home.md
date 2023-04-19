@@ -41,8 +41,11 @@ Mach contours over a wing slice, for the case of M_inf = 0.74 at AOA = 1 deg.
 <img src="https://user-images.githubusercontent.com/29286764/231093801-bfa4bd61-b9c5-4d47-a9b3-480d47d5a21e.png"  width="400" height="300">
 
 Mach contours over a wing slice, for the case of M_inf = 0.20 at AOA = 5 deg.
- 
-In order to perform a sensitivity analysis so as to assess the efect of the addition or suppresion of images on the training process, two datasets have been defined:
+
+*Flow over a convertible aircraft-car flying at subsonic regime. The reason to include this case as well is due to the fact that this vehicle mounts low-aspect ratio wings, so that the influence of the rest of the surfaces over the wing is greater on this type of vehicle than on a typical aircraft.
+
+The images from the dataset are obtained by generating Mach contour plots from slices of the wing. These slices have been generated as well with a postprocessing CFD tool called Paraview.  
+The two datasets have been defined:
 * Original dataset, 150 samples.
 * Augmented dataset
 
