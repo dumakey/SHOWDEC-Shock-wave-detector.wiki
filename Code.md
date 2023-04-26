@@ -1,7 +1,7 @@
 This page is aimed to describe the way in which the tool has been programmed, as well as to add a brief user guide.
 
 # Structure
-The philosophy followed to structure the code is been to build a robust and scalable tool. With this purpose, a Python class-structure has been chosen to structure all the functions (methods) that would enable all the capabilities sought. The skeleton of the code is the following:
+The philosophy followed to structure the code has been to build a robust and scalable tool. With this purpose, a Python class-structure has been chosen to structure all the functions (methods) that would enable all the capabilities sought. The skeleton of the code is the following:
 
 1. A main script, which would act with the role of 'execution flow manager', responsible of setting up the main environments to call other children scripts.
 2. Children scripts, which would deal with each of the parts of the flow analysis:
