@@ -11,3 +11,5 @@ The philosophy followed to structure the code is been to build a robust and scal
 * Data augmentation: a script devoted to manage the dataset augmentation.
 * Models configuration: a specific script where to store all the available models that can be selected to perform an analysis.
 * Postprocessing: a script where to define methods that handle the results output and the way in which they are presented to be further analysed.
+
+## Launch
