@@ -13,6 +13,14 @@ The philosophy followed to structure the code has been to build a robust and sca
 * Postprocessing: a script where to define methods that handle the results output and the way in which they are presented to be further analysed.
 
 ## Launch
-The idea is to externalise as much as possible the launch process, or to split code edition (to set up the case parameters) from case configuration, so that a person who does not code in Python may be able to use the tool by filling a setup case sheet. In order to do that, a separate file (called launcher.dat) has been prepared where the main parameters needed to launch a case (or a bunch of cases) are included.
+The idea is to externalise as much as possible the launch process, or to split code edition (to set up the case parameters) from case configuration, so that a person who does not code in Python may be able to use the tool by filling a setup case sheet. In order to do that, a separate file (called launcher.dat) has been prepared where the main parameters needed to launch a case (or a bunch of cases) are included. The library "re" (regular expressions) has been chosen to read the content of this sheet.
 
-SHOWDEC has been structured in a way that from a user perspective it enables to perform a single training process or a sensitivity analysis, so as to ease the investigation of the effect of some parameter on the performance of the neural network. For this latter case, the parameters that are available for selection are: learning rate, L1, L2 regularization terms, dropout, activation function.
+### Training
+SHOWDEC has been structured in a way that from a user perspective it enables to perform a single training process (SINGLETRAINING) or a sensitivity (SENSANALYSIS) analysis, so as to ease the investigation of the effect of some parameter on the performance of the neural network. For this latter case, the parameters that are available for selection are: learning rate, L1, L2 regularization terms, dropout, activation function.
+
+### Prediction
+Apart from training, the option to predict over a defined set of images has also been implemented. The way to use this capability is to store all the images (Mach contours) in a certain location and SHOWDEC will go search inside to predict and to output two files per dataset found: a .csv file with the main metrics (precision, recall, false positives, false negatives, true positives, true negatives, F1 score) and in another .csv file the prediction for each image read.
+This option is thought for already trained models but in case there is not such a model, a single-training is launched and the prediction is performed afterwards.
+
+### Data augmentation
+This capability has been implemented to solve potential overfitting problems 
