@@ -1,9 +1,9 @@
 SHOWDEC (SHOck Wave DEteCtor) is a deep learning-based tool to developed to detect the presence of a shock wave over Mach contours, fed via RGB images. These images are obtained using CFD and postprocessing tools. Thus SHOWDEC is a discriminator to detect whether there's a shock wave (1) or not (0) over an airfoil.
 
-## Architecture & structure
+# Architecture & structure
 The architecture is based on the usage of CNN, particularly taking advantage of the LeNet architecture. With the aim of developing a robust tool, the structure of the code is Python class-based. Furthermore, a setup template is used to configure all the parameters regarding the type of analysis, the training parameters, among others. 
 
-## Training
+# Training
 The most representative training parameters to set up the case are the following:
 * Learning rate
 * Number of epochs
@@ -13,7 +13,7 @@ The most representative training parameters to set up the case are the following
 * Training size (over the whole dataset provided)
 * Possibility to add additional datasets, on top of the main one
 
-## Dataset augmentation
+# Dataset augmentation
 Due to the lack of a huge dataset with which to comprehensively train the network, several techniques of data augmentation have been implemented, with the aid of OpenCV. The operations available are the following:
 * Rotation
 * Filtering
@@ -22,12 +22,12 @@ Due to the lack of a huge dataset with which to comprehensively train the networ
 * Zoom
 * Image resizing
 
-## Activation plotting
+# Activation plotting
 In order to deeply analyze the evolution of the network's training and to understand what it sees and how the prediction process evolves with the different parameters provided, an additional method has been implemented to plot the intermediate contours passing through the net.
 
 <img src="https://user-images.githubusercontent.com/29286764/232027778-bf7ec667-0b59-49d7-a52d-f994989661f2.png"  width="500" height="400">
 
-## Example over a representative dataset
+# Example over a representative dataset
 As it has been stated above, CFD has been used to obtain the raw data from where to generate the dataset to feed SHOWDEC. The CFD tool selected is SU2, an opensource solver developed by the University of Stanford. Paraview has been configured to postprocess the flow solution and extract the Mach contours that conform the dataset of images.
 
 Three cases have been computed:
@@ -72,6 +72,18 @@ Some examples of the new virtual slices:
 <img src="https://user-images.githubusercontent.com/29286764/233053387-0ec7b972-9215-4b27-867e-e930a15c19d9.jpg"  width="400" height="300">
 
 To sum up, the dataset that has been used to be splitted into training and cross-validation sets are composed of the following:
+
 ### Results
+Several sensitivity analysis have been performed to find the optimal set of parameters that would output a decent performance. By training over a set of 5500 samples (including original and augmented samples) the neural network parameters are the following:
+* Learning rate: 0.003
+* Training size: 80 % (20% devoted to cross-validation and test)
+* Activation function on hidden layers: leakyrelu
+* Regularization: L1 = 0.0; L2 = 0.1; dropout = 0.1
+* Number of epochs: 40
+* Batch size: 16
+* Input (image) shape:  50 x 30 px
+* Optimizer: ADAM
+
+A model with a total amount of 4M parameters, have produced the  
 
 
