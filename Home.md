@@ -87,3 +87,10 @@ Several sensitivity analysis have been performed to find the optimal set of para
 <img src="https://user-images.githubusercontent.com/29286764/234810149-9a153348-8deb-461c-8444-7e738a5f8fc9.png"  width="400" height="300">
 Loss function evolution (Binary Crossentropy) over the training and cross-validation datasets.
 
+As for the prediction for the test dataset:
+Accuracy: 71.93 %
+Recall: 96.65 %
+Precision: 65.12 %
+F1 score: 77.78 %
+AUC: 74.45  %
+
