@@ -96,3 +96,5 @@ As for the prediction for the test dataset:
 * F1 score: 77.78 %
 * AUC: 74.45  %
 
+# Improvements
+The main aspect in which it's worth to strengthen the model has to do with the original samples, that is, the CFD cases over which the Mach slices are extracted to be fed to the model after an adequate postprocessing. Since for the analysis shown above only three CFD cases have been used (because of the lack of a greater variety), the model may not generalize well over new samples of different geometries. For future releases, it is intended to broaden the original dataset with new cases that may well help the model to better segregate.
