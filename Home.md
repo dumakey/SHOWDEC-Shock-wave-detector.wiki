@@ -73,7 +73,7 @@ Some examples of the new virtual slices:
 
 To sum up, the dataset that has been used to be splitted into training and cross-validation sets are composed of the following:
 
-### Results
+## Results
 Several sensitivity analysis have been performed to find the optimal set of parameters that would output a decent performance. By training over a set of 5500 samples (including original and augmented samples) the neural network parameters are the following:
 * Learning rate: 0.003
 * Training size: 80 % (20% devoted to cross-validation and test)
@@ -85,6 +85,7 @@ Several sensitivity analysis have been performed to find the optimal set of para
 * Optimizer: ADAM
   
 <img src="https://user-images.githubusercontent.com/29286764/234810149-9a153348-8deb-461c-8444-7e738a5f8fc9.png"  width="400" height="300">
+
 Loss function evolution (Binary Crossentropy) over the training and cross-validation datasets.
 
 As for the prediction for the test dataset:
