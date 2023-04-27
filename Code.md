@@ -26,4 +26,4 @@ This option is thought for already trained models but in case there is not such 
 This capability has been implemented to solve potential overfitting problems, in case a model needs more training samples to better generalize on unseen samples. The library OpenCV has been used for this purpose and the option in the launcher sheet (DATAGEN) provides the following operations over an image: rotation by a certain angle, (horizontal/vertical) flipping, filtering (gaussian, median, bilateral, emboss), zooming, translation.
 
 ### Activation plotting
-This is a 
+This feature (PLOTACTIVATIONS) is thought for developing purposes, specially when designing the neural network architecture. By importing an already trained model, this method goes through the net to plot layer by layer its activation, indeed what the neural network "sees" when an image is processed and decomposed.
