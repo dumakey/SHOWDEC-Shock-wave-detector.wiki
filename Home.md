@@ -83,7 +83,7 @@ Several sensitivity analysis have been performed to find the optimal set of para
 * Batch size: 16
 * Input (image) shape:  50 x 30 px
 * Optimizer: ADAM
-
-A model with a total amount of 4M parameters, have produced the  
-
+  
+<img src="https://user-images.githubusercontent.com/29286764/234810149-9a153348-8deb-461c-8444-7e738a5f8fc9.png"  width="400" height="300">
+Loss function evolution (Binary Crossentropy) over the training and cross-validation datasets.
 
