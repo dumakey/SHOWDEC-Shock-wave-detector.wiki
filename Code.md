@@ -13,3 +13,6 @@ The philosophy followed to structure the code has been to build a robust and sca
 * Postprocessing: a script where to define methods that handle the results output and the way in which they are presented to be further analysed.
 
 ## Launch
+The idea is to externalise as much as possible the launch process, or to split code edition (to set up the case parameters) from case configuration, so that a person who does not code in Python may be able to use the tool by filling a setup case sheet. In order to do that, a separate file (called launcher.dat) has been prepared where the main parameters needed to launch a case (or a bunch of cases) are included.
+
+SHOWDEC has been structured in a way that from a user perspective it enables to perform a single training process or a sensitivity analysis, so as to ease the investigation of the effect of some parameter on the performance of the neural network. For this latter case, the parameters that are available for selection are: learning rate, L1, L2 regularization terms, dropout, activation function.
